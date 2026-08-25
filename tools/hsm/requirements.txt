@@ -1,2 +1,2 @@
 # python dependencies
-cryptography==38.0.4
+cryptography==50.0.0
